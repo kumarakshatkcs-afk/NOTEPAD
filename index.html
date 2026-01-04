@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>My Notes</h1>
+      </header>
+      
+      <main>
+        <section class="input-section">
+          <div class="input-wrapper">
+            <textarea id="note-input" placeholder="Write a new note..."></textarea>
+            <div class="input-actions">
+              <span id="error-msg" class="error-msg hidden">Please enter some text!</span>
+              <button id="add-btn">Add Note</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="notes-grid" class="notes-grid">
+          <!-- Notes will be injected here -->
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
